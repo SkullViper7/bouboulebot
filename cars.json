@@ -8268,17 +8268,17 @@
         "id": 636
     },
     {
+        "id": 637,
         "nom": "1000 Rallye",
         "marque": "Simca",
         "annee": "1970",
         "pays": "🇫🇷 France",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Rare 🔵",
+        "poids": 30,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/637.webp",
         "moteur": "L4 1.3L",
         "puissance": "82 ch",
-        "masse_kg": "785",
-        "id": 637
+        "masse_kg": "785"
     },
     {
         "nom": "V16T",
