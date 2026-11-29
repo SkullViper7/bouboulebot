@@ -10569,30 +10569,30 @@
         "id": 813
     },
     {
+        "id": 814,
         "nom": "Monza SP1",
         "marque": "Ferrari",
         "annee": "2018",
         "pays": "🇮🇹 Italie",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/814.webp",
         "moteur": "V12 6.5L",
         "puissance": "810 ch",
-        "masse_kg": "1500",
-        "id": 814
+        "masse_kg": "1500"
     },
     {
+        "id": 815,
         "nom": "Monza SP2",
         "marque": "Ferrari",
         "annee": "2018",
         "pays": "🇮🇹 Italie",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/815.webp",
         "moteur": "V12 6.5L",
         "puissance": "810 ch",
-        "masse_kg": "1520",
-        "id": 815
+        "masse_kg": "1520"
     },
     {
         "nom": "Daytona SP3",
