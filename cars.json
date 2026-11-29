@@ -2041,17 +2041,17 @@
         "id": 157
     },
     {
+        "id": 158,
         "nom": "Gemera",
         "marque": "Koenigsegg",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
-        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/158.webp",
         "annee": "2020",
         "pays": "🇸🇪 Suède",
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/158.webp",
         "moteur": "L3 2.0L Bi-Turbo Hybride",
         "puissance": "1700 ch",
-        "masse_kg": "1850",
-        "id": 158
+        "masse_kg": "1850"
     },
     {
         "nom": "GT-XR",
@@ -2431,17 +2431,17 @@
         "id": 187
     },
     {
+        "id": 188,
         "nom": "S7",
         "marque": "Saleen",
         "annee": "2000",
         "pays": "🇺🇸 États-Unis",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/188.webp",
         "moteur": "V8 7.0L Bi-Turbo",
         "puissance": "750 ch",
-        "masse_kg": "1250",
-        "id": 188
+        "masse_kg": "1250"
     },
     {
         "nom": "MF5 GT",
@@ -4953,17 +4953,17 @@
         "id": 381
     },
     {
+        "id": 382,
         "nom": "Regera",
         "marque": "Koenigsegg",
         "annee": "2016",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
-        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/382.webp",
         "pays": "🇸🇪 Suède",
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/382.webp",
         "moteur": "V8 5.0L Bi-Turbo Hybride",
         "puissance": "1500 ch",
-        "masse_kg": "1590",
-        "id": 382
+        "masse_kg": "1590"
     },
     {
         "nom": "Agera RS",
@@ -5564,17 +5564,17 @@
         "id": 428
     },
     {
+        "id": 429,
         "nom": "918 Spyder",
         "marque": "Porsche",
         "annee": "2013",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
-        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/429.webp",
         "pays": "🇩🇪 Allemagne",
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/429.webp",
         "moteur": "V8 4.6L Hybride",
         "puissance": "887 ch",
-        "masse_kg": "1670",
-        "id": 429
+        "masse_kg": "1670"
     },
     {
         "nom": "Scimitar GTE",
@@ -6500,17 +6500,17 @@
         "id": 500
     },
     {
+        "id": 501,
         "nom": "SF90 Stradale",
         "marque": "Ferrari",
         "annee": "2019",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
-        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/501.webp",
         "pays": "🇮🇹 Italie",
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/501.webp",
         "moteur": "V8 4.0L Bi-Turbo Hybride",
         "puissance": "1000 ch",
-        "masse_kg": "1570",
-        "id": 501
+        "masse_kg": "1570"
     },
     {
         "nom": "400 GT",
@@ -6604,17 +6604,17 @@
         "id": 508
     },
     {
+        "id": 509,
         "nom": "Centenario",
         "marque": "Lamborghini",
         "annee": "2016",
         "pays": "🇮🇹 Italie",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/509.webp",
         "moteur": "V12 6.5L",
         "puissance": "770 ch",
-        "masse_kg": "1520",
-        "id": 509
+        "masse_kg": "1520"
     },
     {
         "nom": "A6GCS 53",
@@ -11284,17 +11284,17 @@
         "id": 868
     },
     {
+        "id": 869,
         "nom": "CC850",
         "marque": "Koenigsegg",
         "annee": "2022",
         "pays": "🇸🇪 Suède",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/869.webp",
         "moteur": "V8 5.0L Bi-Turbo",
         "puissance": "1385 ch",
-        "masse_kg": "1385",
-        "id": 869
+        "masse_kg": "1385"
     },
     {
         "nom": "350 GTV",
@@ -16887,17 +16887,17 @@
         "id": 1299
     },
     {
+        "id": 1300,
         "nom": "RH3 Coupé Aerosport",
         "marque": "Ballot",
         "annee": "1932",
         "pays": "🇫🇷 France",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Rare 🔵",
+        "poids": 30,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/1300.webp",
         "moteur": "L8 3.0L",
         "puissance": "105 ch",
-        "masse_kg": "1050",
-        "id": 1300
+        "masse_kg": "1050"
     },
     {
         "nom": "Aérodjet",
@@ -19721,17 +19721,17 @@
         "id": 1517
     },
     {
+        "id": 1518,
         "nom": "CC8S",
         "marque": "Koenigsegg",
         "annee": "2002",
         "pays": "🇸🇪 Suède",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/1518.webp",
         "moteur": "V8 4.7L Bi-Compresseur",
         "puissance": "655 ch",
-        "masse_kg": "1175",
-        "id": 1518
+        "masse_kg": "1175"
     },
     {
         "nom": "CCGT",
@@ -20839,17 +20839,17 @@
         "id": 1603
     },
     {
+        "id": 1604,
         "nom": "J.72",
         "marque": "Panther",
         "annee": "1972",
         "pays": "🇬🇧 Royaume-Uni",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Rare 🔵",
+        "poids": 30,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/1604.webp",
         "moteur": "V12 5.3L",
         "puissance": "242 ch",
-        "masse_kg": "2200",
-        "id": 1604
+        "masse_kg": "2200"
     },
     {
         "nom": "De Ville",
