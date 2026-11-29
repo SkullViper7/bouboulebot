@@ -11531,17 +11531,17 @@
         "id": 887
     },
     {
+        "id": 888,
         "nom": "ECV2",
         "marque": "Lancia",
         "annee": "1988",
         "pays": "🇮🇹 Italie",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Rare 🔵",
+        "poids": 30,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/888.webp",
         "moteur": "L4 1.8L Bi-Turbo",
         "puissance": "600 ch",
-        "masse_kg": "930",
-        "id": 888
+        "masse_kg": "930"
     },
     {
         "nom": "Pu+Ra HPE",
