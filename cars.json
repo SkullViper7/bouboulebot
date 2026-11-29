@@ -52,6 +52,7 @@
         "id": 4
     },
     {
+        "id": 5,
         "nom": "917K",
         "marque": "Porsche",
         "annee": "1970",
@@ -61,8 +62,7 @@
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/5.webp",
         "moteur": "Flat-12 4.5L",
         "puissance": "580 ch",
-        "masse_kg": "800",
-        "id": 5
+        "masse_kg": "800"
     },
     {
         "nom": "911 GT1",
@@ -1534,6 +1534,7 @@
         "id": 118
     },
     {
+        "id": 119,
         "nom": "M3 GTR",
         "marque": "BMW",
         "annee": "1995",
@@ -1543,8 +1544,7 @@
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/119.webp",
         "moteur": "V8 4.0L",
         "puissance": "444 ch",
-        "masse_kg": "1120",
-        "id": 119
+        "masse_kg": "1120"
     },
     {
         "nom": "850CSI",
@@ -10491,17 +10491,17 @@
         "id": 807
     },
     {
+        "id": 808,
         "nom": "250 P5 Pininfarina",
         "marque": "Ferrari",
         "annee": "1968",
         "pays": "🇮🇹 Italie",
-        "rareté": "Mythique 🟣",
-        "poids": 8,
+        "rareté": "Rare 🔵",
+        "poids": 30,
         "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/808.webp",
         "moteur": "V12 3.0L",
         "puissance": "400 ch",
-        "masse_kg": "800",
-        "id": 808
+        "masse_kg": "800"
     },
     {
         "nom": "512S Modulo",
