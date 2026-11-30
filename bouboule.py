@@ -43,6 +43,12 @@ with open('cars.json', 'r', encoding='utf-8') as f:
 # NOUVEAU : Dictionnaire pour trouver instantanément une voiture grâce à son ID
 VOITURES_BY_ID = {v["id"]: v for v in VOITURES if "id" in v}
 
+# Marques comptant au moins 2 modèles (seules éligibles aux succès)
+MARQUES_ELIGIBLES = {
+    marque for marque, count in Counter(v.get("marque") for v in VOITURES if v.get("marque")).items()
+    if count >= 2
+}
+
 # NOUVEAU : Fonction utilitaire pour toujours afficher le nom proprement
 def get_nom_complet(voiture):
     if not voiture: return "Voiture Inconnue"
@@ -1042,9 +1048,8 @@ async def profil(ctx, membre: discord.Member = None):
         if favorite_brand and info.get("marque") == favorite_brand: compte_marque_fav += 1
             
     details = " ".join([f"**{comptes[emj]}** {emj}" for emj in ["🔴", "🟡", "🟣", "🔵", "⚪"] if comptes[emj] > 0]) or "Aucune voiture"
-    succes = profil.get("succes_marques", [])
-    marques_totales = len(set(v.get("marque") for v in VOITURES if v.get("marque")))
-    texte_succes = f"**{len(succes)}/{marques_totales}** marques"
+    succes = [m for m in profil.get("succes_marques", []) if m in MARQUES_ELIGIBLES]
+    texte_succes = f"**{len(succes)}/{len(MARQUES_ELIGIBLES)}** marques"
     
     texte_favori = f"{LOGOS.get(favorite_brand, '')} **{favorite_brand}** ({compte_marque_fav} possédés)" if favorite_brand else "*Aucune marque (`!fav`)*"
         
