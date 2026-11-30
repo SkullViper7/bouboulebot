@@ -166,6 +166,52 @@ async def verifier_succes_marque(ctx, user_id, marque):
         )
         embed.set_footer(text=f"Nouveau solde : {nouveau_solde} 🪙")
         await ctx.channel.send(embed=embed)
+
+@bot.hybrid_command(name="succes", description="Affiche ta progression sur les succès de marques.", aliases=["achievements"])
+async def succes(ctx, membre: discord.Member = None):
+    cible = membre or ctx.author
+    profil = await collection_inventaires.find_one({"_id": str(cible.id)})
+    if not profil:
+        return await ctx.send(f"❌ **{cible.display_name}** n'a pas encore de profil !")
+
+    garage_set = set(profil.get("garage", []))
+    succes_debloques = set(m for m in profil.get("succes_marques", []) if m in MARQUES_ELIGIBLES)
+
+    # Validation automatique si toutes les voitures d'une marque éligible sont déjà dans le garage
+    if cible == ctx.author:
+        for marque in list(MARQUES_ELIGIBLES - succes_debloques):
+            ids_marque = [v["id"] for v in VOITURES if v.get("marque") == marque]
+            if all(vid in garage_set for vid in ids_marque):
+                await verifier_succes_marque(ctx, str(cible.id), marque)
+                succes_debloques.add(marque)
+
+    en_cours = []
+    for marque in MARQUES_ELIGIBLES:
+        if marque in succes_debloques:
+            continue
+        ids_marque = [v["id"] for v in VOITURES if v.get("marque") == marque]
+        manquantes = [vid for vid in ids_marque if vid not in garage_set]
+        en_cours.append((len(manquantes), marque, len(ids_marque) - len(manquantes), len(ids_marque), manquantes))
+
+    en_cours.sort(key=lambda x: (x[0], x[1]))
+
+    lignes = []
+    for nb_manquantes, marque, possedees, total, manquantes in en_cours[:10]:
+        logo = LOGOS.get(marque, "")
+        if nb_manquantes <= 2:
+            noms = ", ".join(VOITURES_BY_ID[vid]["nom"] for vid in manquantes if vid in VOITURES_BY_ID)
+            detail = f"Manque : *{noms}*"
+        else:
+            detail = f"Reste **{nb_manquantes}** modèles"
+        lignes.append(f"{logo} **{marque}** ({possedees}/{total}) — {detail}")
+
+    description = "\n".join(lignes) if lignes else "🏆 **Toutes les marques éligibles sont complétées !**"
+    embed = discord.Embed(
+        title=f"🎖️ Succès Marques de {cible.display_name} ({len(succes_debloques)}/{len(MARQUES_ELIGIBLES)})",
+        description=description,
+        color=discord.Color.brand_green()
+    )
+    await ctx.send(embed=embed)
 #endregion
 
 #region sort
