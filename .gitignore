@@ -22,3 +22,5 @@ Cargo.lock
 Cargo.toml
 src
 target
+assets
+build.rs
