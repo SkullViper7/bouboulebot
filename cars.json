@@ -31796,5 +31796,44 @@
         "moteur": "L6 3.0L Biturbo",
         "puissance": "340 ch",
         "masse_kg": "1600"
+    },
+    {
+        "id": 2447,
+        "nom": "787D",
+        "marque": "Mad Mike",
+        "annee": "2023",
+        "pays": "🎬 Cinéma / TV",
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/2447.webp",
+        "moteur": "R5 3.3L",
+        "puissance": "760 ch",
+        "masse_kg": "N/A"
+    },
+    {
+        "id": 2448,
+        "nom": "Diablo JGT-1",
+        "marque": "Lamborghini",
+        "annee": "2001",
+        "pays": "🇮🇹 Italie",
+        "rareté": "Mythique 🟣",
+        "poids": 8,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/2448.webp",
+        "moteur": "V12 6.0L",
+        "puissance": "655 ch",
+        "masse_kg": "1200"
+    },
+    {
+        "id": 2449,
+        "nom": "Agera R Zijin",
+        "marque": "Koenigsegg",
+        "annee": "2013",
+        "pays": "🇸🇪 Suède",
+        "rareté": "Légendaire 🟡",
+        "poids": 2,
+        "image": "https://raw.githubusercontent.com/SkullViper7/bouboulebot/main/images_webp/2449.webp",
+        "moteur": "V8 5.0L Biturbo",
+        "puissance": "1156 ch",
+        "masse_kg": "1435"
     }
 ]
