@@ -109,14 +109,16 @@ COULEURS_RARETE = {
 }
     
 #region time
-def get_reset_timestamps():
+def get_paris_now():
     try:
-        tz = ZoneInfo("Europe/Paris") 
-    except:
+        tz = ZoneInfo("Europe/Paris")
+    except Exception:
         from datetime import timezone
-        tz = timezone(timedelta(hours=1)) 
-        
-    now = datetime.now(tz)
+        tz = timezone(timedelta(hours=1))
+    return datetime.now(tz)
+
+def get_reset_timestamps():
+    now = get_paris_now()
     heure_dernier_reset = now.hour
     heure_prochain_reset = heure_dernier_reset + 1
     last_reset = now.replace(hour=heure_dernier_reset, minute=0, second=0, microsecond=0)
@@ -403,7 +405,24 @@ async def roll(ctx):
         await ctx.send(f"🏆 Incroyable {ctx.author.mention}, tu possèdes déjà **TOUTES** les voitures du jeu !")
         return
 
-    voiture_gagnee = random.choices(voitures_disponibles, weights=poids_disponibles, k=1)[0]
+    now_paris = get_paris_now()
+    is_christmas = (now_paris.month == 12 and now_paris.day == 25)
+    deja_eu_noel = bool(profil and profil.get("last_christmas_roll_year") == now_paris.year)
+    is_christmas_roll = is_christmas and not deja_eu_noel
+
+    if is_christmas_roll:
+        wishlist_disponibles = [v for v in voitures_disponibles if v["id"] in wishlist_joueur_ids]
+        legendaires_disponibles = [v for v in voitures_disponibles if v.get("rareté") == "Légendaire 🟡"]
+
+        if wishlist_disponibles:
+            voiture_gagnee = random.choice(wishlist_disponibles)
+        elif legendaires_disponibles:
+            voiture_gagnee = random.choice(legendaires_disponibles)
+        else:
+            voiture_gagnee = random.choices(voitures_disponibles, weights=poids_disponibles, k=1)[0]
+    else:
+        voiture_gagnee = random.choices(voitures_disponibles, weights=poids_disponibles, k=1)[0]
+
     nom_complet_gagnee = get_nom_complet(voiture_gagnee)
     print(f"[LOG 🎰] {ctx.author.name} a obtenu l'ID {voiture_gagnee['id']} : {nom_complet_gagnee}")
 
@@ -416,8 +435,12 @@ async def roll(ctx):
     sort_preference = profil.get("sort_preference") if profil else None
     if sort_preference: voitures_possedees_ids = appliquer_tri_garage(voitures_possedees_ids, sort_preference)
     
+    set_fields = {"garage": voitures_possedees_ids, "last_roll": maintenant}
+    if is_christmas_roll:
+        set_fields["last_christmas_roll_year"] = now_paris.year
+
     update_query = {
-        "$set": {"garage": voitures_possedees_ids, "last_roll": maintenant},
+        "$set": set_fields,
         "$inc": {"coins": bonus_coins}
     }
     if voiture_gagnee["id"] in wishlist_joueur_ids:
@@ -449,8 +472,9 @@ async def roll(ctx):
 
     phrase = {"Commun ⚪": "Ouais basique", "Rare 🔵": "Eh pas mal", "Mythique 🟣": "Eh beh mon salaud", "Légendaire 🟡": "Oh pétard", "GOAT 🔴": "WAAAAAAAA"}.get(rarete, "Bien joué")
     voeu_exauce = "\n\n🌟 **VŒU EXAUCÉ !** Retirée de la wishlist." if voiture_gagnee["id"] in wishlist_joueur_ids else ("\n\n⭐ **BINGO !** Modèle de ta marque favorite !" if marque_favorite and voiture_gagnee['marque'] == marque_favorite else "")
+    texte_noel = "\n🎁 Joyeux Noël ! 🎁" if is_christmas_roll else ""
 
-    await ctx.send(content=f"{ctx.author.mention} **{phrase} !**{voeu_exauce}", embed=embed)
+    await ctx.send(content=f"{ctx.author.mention} **{phrase} !**{texte_noel}{voeu_exauce}", embed=embed)
     await verifier_succes_marque(ctx, user_id, voiture_gagnee['marque'])
 
 @roll.error
