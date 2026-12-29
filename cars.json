@@ -5058,8 +5058,8 @@
     },
     {
         "id": 390,
-        "nom": "Bowler Wildcat",
-        "marque": "Land Rover",
+        "nom": "Wildcat",
+        "marque": "Bowler",
         "annee": "1998",
         "pays": "🇬🇧 Royaume-Uni",
         "rareté": "Rare 🔵",
@@ -20931,8 +20931,8 @@
     },
     {
         "id": 1613,
-        "nom": "Bowler Tomcat",
-        "marque": "Land Rover",
+        "nom": "Tomcat",
+        "marque": "Bowler",
         "annee": "1989",
         "pays": "🇬🇧 Royaume-Uni",
         "rareté": "Rare 🔵",
